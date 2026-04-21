@@ -47,6 +47,7 @@ namespace ERP.Application.Service
             var token = await GetToken(user);
             return new UserDto(user.Email, user.DisplayName, token);
         }
+        //
         public async Task<string> GetToken(AppUser user)
         {
 
